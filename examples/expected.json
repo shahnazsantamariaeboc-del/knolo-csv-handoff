@@ -1,0 +1,41 @@
+{
+  "header": [
+    "sku",
+    "units",
+    "unit_price",
+    "note",
+    "note"
+  ],
+  "records": [
+    {
+      "sku": "0007",
+      "units": 2,
+      "unit_price": "0.125",
+      "dispatch_note": "Gate 4,\nask for \"Lin\"",
+      "arrival_note": ""
+    },
+    {
+      "sku": "0007",
+      "units": 2,
+      "unit_price": "0.125",
+      "dispatch_note": null,
+      "arrival_note": "Hold upright"
+    },
+    {
+      "sku": "007",
+      "units": 1,
+      "unit_price": "1.230",
+      "dispatch_note": "",
+      "arrival_note": null
+    },
+    {
+      "sku": "0007",
+      "units": 1,
+      "unit_price": "0.010",
+      "dispatch_note": "North",
+      "arrival_note": "E2"
+    }
+  ],
+  "units": 6,
+  "total_thousandths": 1740
+}
